@@ -1,0 +1,33 @@
+# Raw exchange data must never be committed
+data/
+*.csv
+*.CSV
+*.zip
+*.gz
+# ...except synthetic test fixtures
+!**/fixtures/
+!**/fixtures/**
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Rust
+target/
+
+# Secrets and local settings
+.env
+*.local.json
+appsettings.Development.json
